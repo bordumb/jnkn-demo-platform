@@ -94,7 +94,7 @@ resource "datadog_monitor" "error_rate" {
 # -----------------------------------------------------------------------------
 
 # ✅ This output is consumed by services via DD_API_ENDPOINT
-output "datadog_api_endpoint" {
+output "dd_metrics_url" {
   value       = "https://api.datadoghq.com/api/v1"
   description = "Datadog API endpoint for metrics submission"
 }
