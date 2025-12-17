@@ -1,0 +1,7 @@
+[project]
+name = "jnkn-demo-platform"
+version = "1.0.0"
+description = "Shared platform infrastructure for jnkn demos"
+
+# This is a leaf module - no dependencies on other jnkn projects.
+# Services depend on this module, not the other way around.
